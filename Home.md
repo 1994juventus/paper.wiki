@@ -1,4 +1,4 @@
-Collection of useful papers
+[Google wide and deep network](https://www.tensorflow.org/programmers_guide/)Collection of useful papers
 
 [FB CTR prediction with GBDT feature engineering](https://research.fb.com/wp-content/uploads/2016/11/practical-lessons-from-predicting-clicks-on-ads-at-facebook.pdf?)
 
