@@ -6,4 +6,4 @@ Collection of useful papers
 
 [Google wide and deep network](https://www.tensorflow.org/tutorials/wide_and_deep)
 
-[deep network ctr prediction](https://github.com/wnzhang/deep-ctr)
+[FNN ctr prediction](https://github.com/wnzhang/deep-ctr)
