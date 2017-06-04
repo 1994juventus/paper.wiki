@@ -4,4 +4,4 @@ Collection of useful papers
 
 [FFM modeling intro by meituan team](http://tech.meituan.com/deep-understanding-of-ffm-principles-and-practices.html)
 
-[Google wide and deep network](https://www.tensorflow.org/programmers_guide/)
+[Google wide and deep network](https://www.tensorflow.org/tutorials/wide_and_deep)
